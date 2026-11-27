@@ -90,12 +90,12 @@ const ContactForm = ({ defaultType = 'informations', showTitle = true }: Contact
 
   if (isSubmitted) {
     return (
-      <div className="bg-green-50 border border-green-200 rounded-xl p-8 text-center">
-        <CheckCircle className="w-16 h-16 text-green-500 mx-auto mb-4" />
-        <h3 className="text-xl font-semibold text-green-800 mb-2">
+      <div className="bg-emerald-500/10 border border-emerald-500/30 rounded-xl p-8 text-center">
+        <CheckCircle className="w-16 h-16 text-emerald-400 mx-auto mb-4" />
+        <h3 className="text-xl font-semibold text-emerald-200 mb-2">
           Votre demande a été envoyée
         </h3>
-        <p className="text-green-700">
+        <p className="text-emerald-300">
           Nous vous recontacterons dans les meilleurs délais.
         </p>
       </div>
@@ -106,17 +106,17 @@ const ContactForm = ({ defaultType = 'informations', showTitle = true }: Contact
     <form ref={formRef} onSubmit={handleSubmit} className="space-y-4">
       {showTitle && (
         <div className="mb-6">
-          <h3 className="text-xl font-semibold text-[#0B3D5C] mb-2">
+          <h3 className="text-xl font-semibold text-white mb-2">
             Formulaire de contact
           </h3>
-          <p className="text-gray-600 text-sm">
+          <p className="text-white/70 text-sm">
             Remplissez le formulaire ci-dessous, nous vous recontacterons rapidement.
           </p>
         </div>
       )}
 
       {error && (
-        <div className="bg-red-50 border border-red-200 rounded-lg p-4 text-red-700 text-sm">
+        <div className="bg-red-500/10 border border-red-500/30 rounded-lg p-4 text-red-300 text-sm">
           <p className="font-medium mb-1">Erreur d'envoi</p>
           <p>{error}</p>
           <p className="mt-2 text-xs">
@@ -127,7 +127,7 @@ const ContactForm = ({ defaultType = 'informations', showTitle = true }: Contact
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-1">
+          <label className="block text-sm font-medium text-white/80 mb-1">
             Prénom <span className="text-red-500">*</span>
           </label>
           <input
@@ -142,7 +142,7 @@ const ContactForm = ({ defaultType = 'informations', showTitle = true }: Contact
           />
         </div>
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-1">
+          <label className="block text-sm font-medium text-white/80 mb-1">
             Nom <span className="text-red-500">*</span>
           </label>
           <input
@@ -160,7 +160,7 @@ const ContactForm = ({ defaultType = 'informations', showTitle = true }: Contact
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-1">
+          <label className="block text-sm font-medium text-white/80 mb-1">
             Adresse email <span className="text-red-500">*</span>
           </label>
           <input
@@ -175,7 +175,7 @@ const ContactForm = ({ defaultType = 'informations', showTitle = true }: Contact
           />
         </div>
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-1">
+          <label className="block text-sm font-medium text-white/80 mb-1">
             Numéro de téléphone <span className="text-red-500">*</span>
           </label>
           <input
@@ -193,7 +193,7 @@ const ContactForm = ({ defaultType = 'informations', showTitle = true }: Contact
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-1">
+          <label className="block text-sm font-medium text-white/80 mb-1">
             Formation souhaitée
           </label>
           <select
@@ -211,7 +211,7 @@ const ContactForm = ({ defaultType = 'informations', showTitle = true }: Contact
           </select>
         </div>
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-1">
+          <label className="block text-sm font-medium text-white/80 mb-1">
             Type de demande
           </label>
           <select
@@ -231,7 +231,7 @@ const ContactForm = ({ defaultType = 'informations', showTitle = true }: Contact
       </div>
 
       <div>
-        <label className="block text-sm font-medium text-gray-700 mb-1">
+        <label className="block text-sm font-medium text-white/80 mb-1">
           Message
         </label>
         <textarea
@@ -263,7 +263,7 @@ const ContactForm = ({ defaultType = 'informations', showTitle = true }: Contact
         )}
       </button>
 
-      <p className="text-xs text-gray-500 text-center">
+      <p className="text-xs text-white/55 text-center">
         Nous vous recontactons dans les meilleurs délais.
       </p>
     </form>

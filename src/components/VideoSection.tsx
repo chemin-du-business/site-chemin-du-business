@@ -37,36 +37,36 @@ const VideoSection = () => {
   // Afficher un avertissement pour les fichiers .mov
   if (isMovFile) {
     return (
-      <section className="py-16 bg-white">
+      <section className="py-16 section-plain">
         <div className="section-container">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-8">
-              <h2 className="text-2xl lg:text-3xl font-bold text-[#0B3D5C] mb-4">
+              <h2 className="text-2xl lg:text-3xl font-bold text-white mb-4">
                 {title}
               </h2>
-              <p className="text-gray-600">
+              <p className="text-white/70">
                 {description}
               </p>
             </div>
             
             {/* Message d'erreur pour .mov */}
-            <div className="bg-amber-50 border-2 border-amber-200 rounded-2xl p-8 text-center">
+            <div className="bg-orange-500/10 border-2 border-orange-500/30 rounded-2xl p-8 text-center">
               <AlertCircle className="w-16 h-16 text-amber-500 mx-auto mb-4" />
-              <h3 className="text-xl font-semibold text-amber-800 mb-2">
+              <h3 className="text-xl font-semibold text-orange-200 mb-2">
                 Format vidéo non supporté
               </h3>
-              <p className="text-amber-700 mb-4">
+              <p className="text-orange-300 mb-4">
                 Les fichiers <strong>.mov</strong> ne sont pas compatibles avec tous les navigateurs.
               </p>
-              <div className="bg-white rounded-xl p-6 text-left max-w-2xl mx-auto">
-                <h4 className="font-semibold text-gray-800 mb-3">Pour corriger :</h4>
-                <ol className="space-y-2 text-gray-600 text-sm">
+              <div className="card-cdb rounded-xl p-6 text-left max-w-2xl mx-auto">
+                <h4 className="font-semibold text-white/90 mb-3">Pour corriger :</h4>
+                <ol className="space-y-2 text-white/70 text-sm">
                   <li className="flex items-start gap-2">
-                    <span className="font-bold text-[#0B3D5C]">1.</span>
+                    <span className="font-bold text-white">1.</span>
                     <span>Convertissez votre fichier .mov en .mp4</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="font-bold text-[#0B3D5C]">2.</span>
+                    <span className="font-bold text-white">2.</span>
                     <span>Outils recommandés :</span>
                   </li>
                 </ol>
@@ -76,28 +76,28 @@ const VideoSection = () => {
                       href="https://cloudconvert.com/mov-to-mp4" 
                       target="_blank" 
                       rel="noopener noreferrer"
-                      className="text-[#0B3D5C] hover:underline"
+                      className="text-white hover:underline"
                     >
                       → CloudConvert (en ligne, gratuit)
                     </a>
                   </li>
                   <li>
-                    <span className="text-gray-600">→ QuickTime Player (Mac) : Fichier → Exporter</span>
+                    <span className="text-white/70">→ QuickTime Player (Mac) : Fichier → Exporter</span>
                   </li>
                   <li>
                     <a 
                       href="https://handbrake.fr" 
                       target="_blank" 
                       rel="noopener noreferrer"
-                      className="text-[#0B3D5C] hover:underline"
+                      className="text-white hover:underline"
                     >
                       → HandBrake (Windows/Mac, gratuit)
                     </a>
                   </li>
                 </ul>
                 <li className="flex items-start gap-2 mt-3 text-sm">
-                  <span className="font-bold text-[#0B3D5C]">3.</span>
-                  <span>Uploadez le fichier .mp4 et mettez à jour le lien dans <code className="bg-gray-100 px-1 rounded">src/data/config.ts</code></span>
+                  <span className="font-bold text-white">3.</span>
+                  <span>Uploadez le fichier .mp4 et mettez à jour le lien dans <code className="bg-white/10 px-1 rounded">src/data/config.ts</code></span>
                 </li>
               </div>
             </div>
@@ -108,14 +108,14 @@ const VideoSection = () => {
   }
 
   return (
-    <section className="py-16 bg-white">
+    <section className="py-16 section-plain">
       <div className="section-container">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-8">
-            <h2 className="text-2xl lg:text-3xl font-bold text-[#0B3D5C] mb-4">
+            <h2 className="text-2xl lg:text-3xl font-bold text-white mb-4">
               {title}
             </h2>
-            <p className="text-gray-600">
+            <p className="text-white/70">
               {description}
             </p>
           </div>
@@ -140,7 +140,7 @@ const VideoSection = () => {
               <video
                 controls
                 className="max-w-full max-h-[80vh] rounded-2xl shadow-xl"
-                poster="/logo.png"
+                poster="/logo-icon.png"
                 style={{ 
                   width: 'auto',
                   height: 'auto',

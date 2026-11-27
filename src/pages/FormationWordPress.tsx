@@ -89,17 +89,17 @@ const FormationWordPress = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-[#0B3D5C] to-[#1A5A7A] text-white py-16">
+      <section className="hero-cdb text-white py-16">
         <div className="section-container">
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full text-sm mb-4">
-              <Award className="w-4 h-4 text-[#F5A623]" />
+              <Award className="w-4 h-4 text-orange-400" />
               <span>Évaluation Tosa WordPress – Niveau 1</span>
             </div>
             <h1 className="text-3xl lg:text-4xl font-bold mb-4">
               Créer et gérer des sites web avec WordPress
             </h1>
-            <p className="text-lg text-blue-100 leading-relaxed mb-6">
+            <p className="text-lg text-violet-100 leading-relaxed mb-6">
               Découvrez WordPress et acquérez les compétences fondamentales pour créer, personnaliser et gérer un premier site internet. Le parcours aborde aussi les bases de WooCommerce, une ouverture aux solutions e-commerce et les principales étapes de mise en ligne d'un site.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
@@ -116,56 +116,56 @@ const FormationWordPress = () => {
       </section>
 
       {/* Info Box Section */}
-      <section className="py-8 bg-white border-b">
+      <section className="py-8 section-plain border-b">
         <div className="section-container">
-          <div className="bg-gray-50 rounded-xl p-6">
+          <div className="bg-white/[0.04] rounded-xl p-6">
             <div className="grid grid-cols-2 md:grid-cols-5 gap-6">
               <div className="flex items-center gap-3">
-                <Clock className="w-5 h-5 text-[#F5A623]" />
+                <Clock className="w-5 h-5 text-orange-400" />
                 <div>
-                  <span className="text-sm text-gray-500">Durée</span>
-                  <p className="font-medium text-[#0B3D5C]">4 heures</p>
+                  <span className="text-sm text-white/55">Durée</span>
+                  <p className="font-medium text-white">4 heures</p>
                 </div>
               </div>
               <div className="flex items-center gap-3">
-                <Hourglass className="w-5 h-5 text-[#F5A623]" />
+                <Hourglass className="w-5 h-5 text-orange-400" />
                 <div>
-                  <span className="text-sm text-gray-500">Horaires</span>
-                  <p className="font-medium text-[#0B3D5C]">9h00 – 13h00</p>
+                  <span className="text-sm text-white/55">Horaires</span>
+                  <p className="font-medium text-white">9h00 – 13h00</p>
                 </div>
               </div>
               <div className="flex items-center gap-3">
-                <Monitor className="w-5 h-5 text-[#F5A623]" />
+                <Monitor className="w-5 h-5 text-orange-400" />
                 <div>
-                  <span className="text-sm text-gray-500">Format</span>
-                  <p className="font-medium text-[#0B3D5C]">Distanciel</p>
+                  <span className="text-sm text-white/55">Format</span>
+                  <p className="font-medium text-white">Distanciel</p>
                 </div>
               </div>
               <div className="flex items-center gap-3">
-                <Award className="w-5 h-5 text-[#F5A623]" />
+                <Award className="w-5 h-5 text-orange-400" />
                 <div>
-                  <span className="text-sm text-gray-500">Évaluation</span>
-                  <p className="font-medium text-[#0B3D5C]">Tosa WordPress Niveau 1</p>
+                  <span className="text-sm text-white/55">Évaluation</span>
+                  <p className="font-medium text-white">Tosa WordPress Niveau 1</p>
                 </div>
               </div>
               <div className="flex items-center gap-3">
-                <Wallet className="w-5 h-5 text-[#F5A623]" />
+                <Wallet className="w-5 h-5 text-orange-400" />
                 <div>
-                  <span className="text-sm text-gray-500">Prix</span>
-                  <p className="font-medium text-[#0B3D5C]">1 600 € TTC</p>
+                  <span className="text-sm text-white/55">Prix</span>
+                  <p className="font-medium text-white">1 600 € TTC</p>
                 </div>
               </div>
             </div>
             <div className="mt-4 pt-4 border-t text-center">
-              <span className="text-sm text-gray-500">Financement : </span>
-              <span className="font-medium text-[#0B3D5C]">CPF / Personnel</span>
+              <span className="text-sm text-white/55">Financement : </span>
+              <span className="font-medium text-white">CPF / Personnel</span>
             </div>
           </div>
         </div>
       </section>
 
       {/* Content */}
-      <section className="py-16 bg-white">
+      <section className="py-16 section-plain">
         <div className="section-container">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
             {/* Main Content */}
@@ -173,16 +173,16 @@ const FormationWordPress = () => {
               {/* Objectifs */}
               <div>
                 <div className="flex items-center gap-3 mb-6">
-                  <div className="w-10 h-10 rounded-lg bg-[#0B3D5C]/10 flex items-center justify-center">
-                    <Target className="w-5 h-5 text-[#0B3D5C]" />
+                  <div className="w-10 h-10 rounded-lg bg-violet-500/15 flex items-center justify-center">
+                    <Target className="w-5 h-5 text-white" />
                   </div>
-                  <h2 className="text-2xl font-bold text-[#0B3D5C]">Objectifs</h2>
+                  <h2 className="text-2xl font-bold text-white">Objectifs</h2>
                 </div>
                 <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   {objectifs.map((objectif, index) => (
                     <li key={index} className="flex items-start gap-3">
-                      <CheckCircle className="w-5 h-5 text-[#2EC4B6] flex-shrink-0 mt-0.5" />
-                      <span className="text-gray-700">{objectif}</span>
+                      <CheckCircle className="w-5 h-5 text-violet-400 flex-shrink-0 mt-0.5" />
+                      <span className="text-white/80">{objectif}</span>
                     </li>
                   ))}
                 </ul>
@@ -191,13 +191,13 @@ const FormationWordPress = () => {
               {/* Public */}
               <div>
                 <div className="flex items-center gap-3 mb-6">
-                  <div className="w-10 h-10 rounded-lg bg-[#0B3D5C]/10 flex items-center justify-center">
-                    <Users className="w-5 h-5 text-[#0B3D5C]" />
+                  <div className="w-10 h-10 rounded-lg bg-violet-500/15 flex items-center justify-center">
+                    <Users className="w-5 h-5 text-white" />
                   </div>
-                  <h2 className="text-2xl font-bold text-[#0B3D5C]">Public concerné</h2>
+                  <h2 className="text-2xl font-bold text-white">Public concerné</h2>
                 </div>
                 <div className="info-box">
-                  <p className="text-gray-700">
+                  <p className="text-white/80">
                     Débutants ayant peu ou jamais utilisé WordPress, entrepreneurs, porteurs de projet, freelances débutants, salariés et personnes en reconversion professionnelle, étudiants et demandeurs d'emploi — et plus largement à toute personne souhaitant apprendre à créer et gérer un premier site WordPress.
                   </p>
                 </div>
@@ -206,27 +206,27 @@ const FormationWordPress = () => {
               {/* Prérequis */}
               <div>
                 <div className="flex items-center gap-3 mb-6">
-                  <div className="w-10 h-10 rounded-lg bg-[#0B3D5C]/10 flex items-center justify-center">
-                    <CheckCircle className="w-5 h-5 text-[#0B3D5C]" />
+                  <div className="w-10 h-10 rounded-lg bg-violet-500/15 flex items-center justify-center">
+                    <CheckCircle className="w-5 h-5 text-white" />
                   </div>
-                  <h2 className="text-2xl font-bold text-[#0B3D5C]">Prérequis</h2>
+                  <h2 className="text-2xl font-bold text-white">Prérequis</h2>
                 </div>
                 <ul className="space-y-2">
                   <li className="flex items-center gap-3">
-                    <CheckCircle className="w-4 h-4 text-[#2EC4B6]" />
-                    <span className="text-gray-700">Aucune connaissance préalable de WordPress n'est nécessaire</span>
+                    <CheckCircle className="w-4 h-4 text-violet-400" />
+                    <span className="text-white/80">Aucune connaissance préalable de WordPress n'est nécessaire</span>
                   </li>
                   <li className="flex items-center gap-3">
-                    <CheckCircle className="w-4 h-4 text-[#2EC4B6]" />
-                    <span className="text-gray-700">Savoir utiliser les fonctions courantes d'un ordinateur</span>
+                    <CheckCircle className="w-4 h-4 text-violet-400" />
+                    <span className="text-white/80">Savoir utiliser les fonctions courantes d'un ordinateur</span>
                   </li>
                   <li className="flex items-center gap-3">
-                    <CheckCircle className="w-4 h-4 text-[#2EC4B6]" />
-                    <span className="text-gray-700">Savoir naviguer sur Internet</span>
+                    <CheckCircle className="w-4 h-4 text-violet-400" />
+                    <span className="text-white/80">Savoir naviguer sur Internet</span>
                   </li>
                   <li className="flex items-center gap-3">
-                    <CheckCircle className="w-4 h-4 text-[#2EC4B6]" />
-                    <span className="text-gray-700">Disposer d'un ordinateur et d'une connexion Internet stable</span>
+                    <CheckCircle className="w-4 h-4 text-violet-400" />
+                    <span className="text-white/80">Disposer d'un ordinateur et d'une connexion Internet stable</span>
                   </li>
                 </ul>
               </div>
@@ -234,23 +234,23 @@ const FormationWordPress = () => {
               {/* Programme */}
               <div>
                 <div className="flex items-center gap-3 mb-6">
-                  <div className="w-10 h-10 rounded-lg bg-[#0B3D5C]/10 flex items-center justify-center">
-                    <BookOpen className="w-5 h-5 text-[#0B3D5C]" />
+                  <div className="w-10 h-10 rounded-lg bg-violet-500/15 flex items-center justify-center">
+                    <BookOpen className="w-5 h-5 text-white" />
                   </div>
-                  <h2 className="text-2xl font-bold text-[#0B3D5C]">Programme</h2>
+                  <h2 className="text-2xl font-bold text-white">Programme</h2>
                 </div>
                 <div className="space-y-4">
                   {programme.map((item, index) => (
-                    <div key={index} className="flex gap-4 p-4 bg-gray-50 rounded-lg">
-                      <div className="w-8 h-8 rounded-full bg-[#0B3D5C] text-white flex items-center justify-center flex-shrink-0 text-sm font-medium">
+                    <div key={index} className="flex gap-4 p-4 bg-white/[0.04] rounded-lg">
+                      <div className="w-8 h-8 rounded-full bg-gradient-cdb text-white flex items-center justify-center flex-shrink-0 text-sm font-medium">
                         {index + 1}
                       </div>
                       <div className="flex-grow">
                         <div className="flex items-center justify-between gap-2 mb-1">
-                          <h3 className="font-medium text-[#0B3D5C]">{item.titre}</h3>
-                          <span className="text-xs text-gray-500 whitespace-nowrap">{item.duree}</span>
+                          <h3 className="font-medium text-white">{item.titre}</h3>
+                          <span className="text-xs text-white/55 whitespace-nowrap">{item.duree}</span>
                         </div>
-                        <p className="text-sm text-gray-600">{item.description}</p>
+                        <p className="text-sm text-white/70">{item.description}</p>
                       </div>
                     </div>
                   ))}
@@ -260,22 +260,22 @@ const FormationWordPress = () => {
               {/* Méthodes pédagogiques */}
               <div>
                 <div className="flex items-center gap-3 mb-6">
-                  <div className="w-10 h-10 rounded-lg bg-[#0B3D5C]/10 flex items-center justify-center">
-                    <GraduationCap className="w-5 h-5 text-[#0B3D5C]" />
+                  <div className="w-10 h-10 rounded-lg bg-violet-500/15 flex items-center justify-center">
+                    <GraduationCap className="w-5 h-5 text-white" />
                   </div>
-                  <h2 className="text-2xl font-bold text-[#0B3D5C]">Méthodes pédagogiques</h2>
+                  <h2 className="text-2xl font-bold text-white">Méthodes pédagogiques</h2>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {methodesPedagogiques.map((methode, index) => (
                     <div
                       key={index}
-                      className={`p-4 bg-blue-50 rounded-lg ${
+                      className={`p-4 bg-violet-500/10 rounded-lg ${
                         index === methodesPedagogiques.length - 1 && methodesPedagogiques.length % 2 !== 0
                           ? 'md:col-span-2'
                           : ''
                       }`}
                     >
-                      <p className="text-gray-700">{methode}</p>
+                      <p className="text-white/80">{methode}</p>
                     </div>
                   ))}
                 </div>
@@ -284,42 +284,42 @@ const FormationWordPress = () => {
               {/* Moyens techniques */}
               <div>
                 <div className="flex items-center gap-3 mb-6">
-                  <div className="w-10 h-10 rounded-lg bg-[#0B3D5C]/10 flex items-center justify-center">
-                    <Wrench className="w-5 h-5 text-[#0B3D5C]" />
+                  <div className="w-10 h-10 rounded-lg bg-violet-500/15 flex items-center justify-center">
+                    <Wrench className="w-5 h-5 text-white" />
                   </div>
-                  <h2 className="text-2xl font-bold text-[#0B3D5C]">Moyens techniques</h2>
+                  <h2 className="text-2xl font-bold text-white">Moyens techniques</h2>
                 </div>
                 <div className="flex flex-wrap gap-3">
-                  <span className="px-4 py-2 bg-gray-100 rounded-full text-sm text-gray-700">Environnement WordPress</span>
-                  <span className="px-4 py-2 bg-gray-100 rounded-full text-sm text-gray-700">Environnement WooCommerce</span>
-                  <span className="px-4 py-2 bg-gray-100 rounded-full text-sm text-gray-700">Environnement Shopify (démonstrations)</span>
-                  <span className="px-4 py-2 bg-gray-100 rounded-full text-sm text-gray-700">Microsoft Teams</span>
-                  <span className="px-4 py-2 bg-gray-100 rounded-full text-sm text-gray-700">Supports pédagogiques numériques</span>
+                  <span className="px-4 py-2 bg-white/10 rounded-full text-sm text-white/80">Environnement WordPress</span>
+                  <span className="px-4 py-2 bg-white/10 rounded-full text-sm text-white/80">Environnement WooCommerce</span>
+                  <span className="px-4 py-2 bg-white/10 rounded-full text-sm text-white/80">Environnement Shopify (démonstrations)</span>
+                  <span className="px-4 py-2 bg-white/10 rounded-full text-sm text-white/80">Microsoft Teams</span>
+                  <span className="px-4 py-2 bg-white/10 rounded-full text-sm text-white/80">Supports pédagogiques numériques</span>
                 </div>
               </div>
 
               {/* Évaluation */}
               <div>
                 <div className="flex items-center gap-3 mb-6">
-                  <div className="w-10 h-10 rounded-lg bg-[#0B3D5C]/10 flex items-center justify-center">
-                    <FileText className="w-5 h-5 text-[#0B3D5C]" />
+                  <div className="w-10 h-10 rounded-lg bg-violet-500/15 flex items-center justify-center">
+                    <FileText className="w-5 h-5 text-white" />
                   </div>
-                  <h2 className="text-2xl font-bold text-[#0B3D5C]">Évaluation</h2>
+                  <h2 className="text-2xl font-bold text-white">Évaluation</h2>
                 </div>
-                <p className="text-gray-600 mb-6 text-sm">
+                <p className="text-white/70 mb-6 text-sm">
                   Le parcours comporte quatre temps d'évaluation complémentaires, du positionnement initial à l'évaluation TOSA WordPress – Niveau 1.
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {etapesEvaluation.map((etape, index) => {
                     const Icone = etape.icone;
                     return (
-                      <div key={index} className="flex gap-3 p-4 bg-gray-50 rounded-lg">
-                        <div className="w-9 h-9 rounded-lg bg-[#0B3D5C]/10 flex items-center justify-center flex-shrink-0">
-                          <Icone className="w-4 h-4 text-[#0B3D5C]" />
+                      <div key={index} className="flex gap-3 p-4 bg-white/[0.04] rounded-lg">
+                        <div className="w-9 h-9 rounded-lg bg-violet-500/15 flex items-center justify-center flex-shrink-0">
+                          <Icone className="w-4 h-4 text-white" />
                         </div>
                         <div>
-                          <h3 className="font-medium text-[#0B3D5C] text-sm mb-1">{etape.titre}</h3>
-                          <p className="text-xs text-gray-600">{etape.description}</p>
+                          <h3 className="font-medium text-white text-sm mb-1">{etape.titre}</h3>
+                          <p className="text-xs text-white/70">{etape.description}</p>
                         </div>
                       </div>
                     );
@@ -330,16 +330,16 @@ const FormationWordPress = () => {
               {/* Débouchés */}
               <div>
                 <div className="flex items-center gap-3 mb-6">
-                  <div className="w-10 h-10 rounded-lg bg-[#0B3D5C]/10 flex items-center justify-center">
-                    <Briefcase className="w-5 h-5 text-[#0B3D5C]" />
+                  <div className="w-10 h-10 rounded-lg bg-violet-500/15 flex items-center justify-center">
+                    <Briefcase className="w-5 h-5 text-white" />
                   </div>
-                  <h2 className="text-2xl font-bold text-[#0B3D5C]">Débouchés</h2>
+                  <h2 className="text-2xl font-bold text-white">Débouchés</h2>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {debouches.map((debouche, index) => (
-                    <div key={index} className="flex items-center gap-3 p-4 bg-green-50 rounded-lg">
-                      <CheckCircle className="w-5 h-5 text-green-600" />
-                      <span className="text-gray-700">{debouche}</span>
+                    <div key={index} className="flex items-center gap-3 p-4 bg-emerald-500/10 rounded-lg">
+                      <CheckCircle className="w-5 h-5 text-emerald-400" />
+                      <span className="text-white/80">{debouche}</span>
                     </div>
                   ))}
                 </div>
@@ -350,75 +350,75 @@ const FormationWordPress = () => {
             <div className="lg:col-span-1">
               <div className="sticky top-24 space-y-6">
                 {/* Évaluation Card */}
-                <div className="bg-gradient-to-br from-[#0B3D5C] to-[#1A5A7A] rounded-xl p-6 text-white">
-                  <Award className="w-10 h-10 text-[#F5A623] mb-4" />
+                <div className="bg-gradient-to-br from-violet-600 to-violet-900 rounded-xl p-6 text-white">
+                  <Award className="w-10 h-10 text-orange-400 mb-4" />
                   <h3 className="text-lg font-semibold mb-2">Évaluation Tosa</h3>
-                  <p className="text-blue-100 text-sm mb-4">
+                  <p className="text-violet-100 text-sm mb-4">
                     Test Tosa RS6965 – Créer et gérer des sites web avec WordPress – Niveau 1 validé
                   </p>
                   <div className="flex items-center gap-2 text-sm mb-2">
-                    <CheckCircle className="w-4 h-4 text-[#2EC4B6]" />
+                    <CheckCircle className="w-4 h-4 text-violet-400" />
                     <span>RS6965 enregistré à France Compétences</span>
                   </div>
                   <div className="flex items-center gap-2 text-sm">
-                    <Timer className="w-4 h-4 text-[#2EC4B6]" />
+                    <Timer className="w-4 h-4 text-violet-400" />
                     <span>Réalisable dans les 12 mois suivant l'entrée en formation</span>
                   </div>
                 </div>
 
                 {/* Formateur Card */}
-                <div className="bg-white rounded-xl p-6 shadow-lg border">
+                <div className="card-cdb rounded-xl p-6 shadow-lg border">
                   <div className="flex items-center gap-3 mb-4">
-                    <div className="w-12 h-12 rounded-full bg-[#F5A623]/10 flex items-center justify-center flex-shrink-0">
-                      <User className="w-6 h-6 text-[#F5A623]" />
+                    <div className="w-12 h-12 rounded-full bg-orange-500/15 flex items-center justify-center flex-shrink-0">
+                      <User className="w-6 h-6 text-orange-400" />
                     </div>
                     <div>
-                      <h3 className="text-base font-semibold text-[#0B3D5C]">Gracia Kumbu Voka</h3>
-                      <p className="text-xs text-gray-500">Entrepreneur et formateur</p>
+                      <h3 className="text-base font-semibold text-white">Gracia Kumbu Voka</h3>
+                      <p className="text-xs text-white/55">Entrepreneur et formateur</p>
                     </div>
                   </div>
-                  <p className="text-sm text-gray-600">
+                  <p className="text-sm text-white/70">
                     Spécialisé dans le digital, l'entrepreneuriat, le e-commerce et l'intelligence artificielle, il accompagne les apprenants dans le développement de compétences numériques concrètes, notamment sur WordPress.
                   </p>
                 </div>
 
                 {/* Indicateurs Card */}
-                <div className="bg-white rounded-xl p-6 shadow-lg border">
-                  <TrendingUp className="w-10 h-10 text-[#2EC4B6] mb-4" />
-                  <h3 className="text-lg font-semibold text-[#0B3D5C] mb-4">Indicateurs</h3>
+                <div className="card-cdb rounded-xl p-6 shadow-lg border">
+                  <TrendingUp className="w-10 h-10 text-violet-400 mb-4" />
+                  <h3 className="text-lg font-semibold text-white mb-4">Indicateurs</h3>
                   <div className="space-y-4">
                     <div className="flex items-center justify-between">
-                      <span className="text-gray-600 text-sm">Satisfaction</span>
+                      <span className="text-white/70 text-sm">Satisfaction</span>
                       <div className="flex items-center gap-1">
-                        <Star className="w-4 h-4 text-[#F5A623] fill-[#F5A623]" />
-                        <span className="font-semibold text-[#0B3D5C]">{indicateurs.satisfaction} / 10</span>
+                        <Star className="w-4 h-4 text-orange-400 fill-orange-400" />
+                        <span className="font-semibold text-white">{indicateurs.satisfaction} / 10</span>
                       </div>
                     </div>
                     <div className="flex items-center justify-between">
-                      <span className="text-gray-600 text-sm">Niveau 1 garanti</span>
+                      <span className="text-white/70 text-sm">Niveau 1 garanti</span>
                       <div className="flex items-center gap-1">
-                        <Shield className="w-4 h-4 text-[#F5A623]" />
-                        <span className="font-semibold text-[#0B3D5C]">{indicateurs.niveau1Garanti}%</span>
+                        <Shield className="w-4 h-4 text-orange-400" />
+                        <span className="font-semibold text-white">{indicateurs.niveau1Garanti}%</span>
                       </div>
                     </div>
                     <div className="flex items-center justify-between">
-                      <span className="text-gray-600 text-sm">Dépassement Niveau 1</span>
-                      <span className="font-semibold text-[#0B3D5C]">{indicateurs.depassementNiveau1}%</span>
+                      <span className="text-white/70 text-sm">Dépassement Niveau 1</span>
+                      <span className="font-semibold text-white">{indicateurs.depassementNiveau1}%</span>
                     </div>
                   </div>
                 </div>
 
                 {/* Prochaines sessions */}
-                <div className="bg-white rounded-xl p-6 shadow-lg border">
-                  <Calendar className="w-10 h-10 text-[#F5A623] mb-4" />
-                  <h3 className="text-lg font-semibold text-[#0B3D5C] mb-4">Prochaines sessions</h3>
+                <div className="card-cdb rounded-xl p-6 shadow-lg border">
+                  <Calendar className="w-10 h-10 text-orange-400 mb-4" />
+                  <h3 className="text-lg font-semibold text-white mb-4">Prochaines sessions</h3>
                   <div className="space-y-3">
                     {wordpressSessions.length > 0 ? (
                       wordpressSessions.map((session) => (
                         <SessionSidebar key={session.id} session={session} />
                       ))
                     ) : (
-                      <p className="text-gray-500 text-sm">Sessions sur demande</p>
+                      <p className="text-white/55 text-sm">Sessions sur demande</p>
                     )}
                   </div>
                   <div className="mt-6 pt-4 border-t">
@@ -432,25 +432,25 @@ const FormationWordPress = () => {
                 </div>
 
                 {/* Accessibilité */}
-                <div className="bg-purple-50 rounded-xl p-6">
-                  <Accessibility className="w-8 h-8 text-[#6B5B95] mb-3" />
-                  <h3 className="text-base font-semibold text-[#0B3D5C] mb-2">Accessibilité</h3>
-                  <p className="text-sm text-gray-600 mb-3">
+                <div className="bg-fuchsia-500/10 rounded-xl p-6">
+                  <Accessibility className="w-8 h-8 text-fuchsia-400 mb-3" />
+                  <h3 className="text-base font-semibold text-white mb-2">Accessibilité</h3>
+                  <p className="text-sm text-white/70 mb-3">
                     Formation accessible aux personnes en situation de handicap.
                   </p>
                   <a 
                     href={`mailto:${contactInfo.emailHandicap}`}
-                    className="text-sm text-[#6B5B95] hover:underline"
+                    className="text-sm text-fuchsia-400 hover:underline"
                   >
                     {contactInfo.emailHandicap}
                   </a>
                 </div>
 
                 {/* Accès à la formation */}
-                <div className="bg-amber-50 rounded-xl p-6">
-                  <Timer className="w-8 h-8 text-amber-600 mb-3" />
-                  <h3 className="text-base font-semibold text-[#0B3D5C] mb-2">Accès à la formation</h3>
-                  <ul className="text-sm text-gray-600 space-y-2">
+                <div className="bg-orange-500/10 rounded-xl p-6">
+                  <Timer className="w-8 h-8 text-orange-300 mb-3" />
+                  <h3 className="text-base font-semibold text-white mb-2">Accès à la formation</h3>
+                  <ul className="text-sm text-white/70 space-y-2">
                     <li>• L'inscription se fait directement auprès de notre organisme de formation, en prenant contact sur le site, par téléphone ou par email. Avant l'entrée en formation, vous recevez toutes les informations et documents nécessaires à votre participation.</li>
                     <li>• Inscription jusqu'à 15 jours avant la formation</li>
                   </ul>
@@ -462,14 +462,14 @@ const FormationWordPress = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 section-alt">
         <div className="section-container">
           <div className="max-w-3xl mx-auto text-center">
-            <MessageSquare className="w-12 h-12 text-[#F5A623] mx-auto mb-4" />
-            <h2 className="text-2xl font-bold text-[#0B3D5C] mb-4">
+            <MessageSquare className="w-12 h-12 text-orange-400 mx-auto mb-4" />
+            <h2 className="text-2xl font-bold text-white mb-4">
               Vous avez des questions ?
             </h2>
-            <p className="text-gray-600 mb-8">
+            <p className="text-white/70 mb-8">
               Notre équipe est à votre disposition pour vous accompagner dans votre projet de formation
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -486,12 +486,12 @@ const FormationWordPress = () => {
       </section>
 
       {/* Enregistrement RS */}
-      <section className="py-6 bg-white border-t">
+      <section className="py-6 section-plain border-t">
         <div className="section-container">
-          <p className="text-xs text-gray-500 text-center max-w-2xl mx-auto">
+          <p className="text-xs text-white/55 text-center max-w-2xl mx-auto">
             RS6965 – Créer et gérer des sites web avec WordPress (Tosa). Date de décision : 18/12/2024. Date d'échéance de l'enregistrement : 18/12/2027 (à partir du Niveau 3).
           </p>
-          <p className="text-xs text-gray-400 text-center max-w-2xl mx-auto mt-2">
+          <p className="text-xs text-white/50 text-center max-w-2xl mx-auto mt-2">
             Ces informations sont mises à jour régulièrement. Dernière mise à jour : 28/08/2026.
           </p>
         </div>

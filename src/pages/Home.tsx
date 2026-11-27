@@ -2,7 +2,9 @@ import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Accessibility, Wallet, Calendar, Star, TrendingUp, CheckCircle, Globe, Cpu, Shield } from 'lucide-react';
 import SessionCard from '@/components/SessionCard';
-import VideoSection from '@/components/VideoSection';
+import HeroOrbit from '@/components/HeroOrbit';
+import Marquee from '@/components/Marquee';
+import CountUp from '@/components/CountUp';
 import { prochainesSessions, indicateurs } from '@/data/sessions';
 import { calendlyLink } from '@/data/config';
 
@@ -45,13 +47,13 @@ const Home = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-[#0B3D5C] to-[#1A5A7A] text-white py-16 lg:py-24">
-        <div className="section-container">
-          <div className="max-w-3xl">
-            <h1 className="text-3xl lg:text-5xl font-bold mb-6 leading-tight">
-              Formations digitales professionnelles et évaluées
+      <section className="hero-cdb text-white py-16 lg:py-24">
+        <div className="section-container grid items-center gap-12 lg:grid-cols-[1.35fr_1fr]">
+          <div className="hero-enter">
+            <h1 className="text-4xl lg:text-6xl font-extrabold mb-6 leading-[1.08]">
+              Formations digitales <span className="text-gradient-anim">professionnelles et évaluées</span>
             </h1>
-            <p className="text-lg lg:text-xl text-blue-100 mb-8 leading-relaxed">
+            <p className="text-lg lg:text-xl text-white/70 mb-8 leading-relaxed">
               Développez des compétences concrètes, immédiatement mobilisables dans votre activité professionnelle.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
@@ -68,20 +70,20 @@ const Home = () => {
               </button>
             </div>
           </div>
+          <HeroOrbit />
         </div>
       </section>
 
-      {/* Video Section */}
-      <VideoSection />
+      <Marquee />
 
       {/* Formations Section */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 section-alt">
         <div className="section-container">
           <div className="text-center mb-12">
-            <h2 className="text-2xl lg:text-3xl font-bold text-[#0B3D5C] mb-4">
+            <h2 className="text-2xl lg:text-3xl font-bold text-white mb-4">
               Nos formations
             </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
+            <p className="text-white/70 max-w-2xl mx-auto">
               Découvrez nos formations professionnelles, conçues pour développer des compétences concrètes et applicables rapidement.
             </p>
           </div>
@@ -89,17 +91,17 @@ const Home = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {/* Formation WordPress */}
             <div className="card-formation">
-              <div className="w-14 h-14 rounded-xl bg-[#0B3D5C]/10 flex items-center justify-center mb-4">
-                <Globe className="w-7 h-7 text-[#0B3D5C]" />
+              <div className="w-14 h-14 rounded-xl bg-violet-500/15 flex items-center justify-center mb-4">
+                <Globe className="w-7 h-7 text-white" />
               </div>
-              <h3 className="text-xl font-semibold text-[#0B3D5C] mb-2">
+              <h3 className="text-xl font-semibold text-white mb-2">
                 Créer et gérer des sites web avec WordPress
               </h3>
               <span className="badge-certification mb-4 inline-block">Évaluation Tosa</span>
-              <p className="text-gray-600 mb-4 text-sm">
+              <p className="text-white/70 mb-4 text-sm">
                 Créez un site web professionnel et gérez-le en autonomie. Évaluation Tosa WordPress Niveau 1.
               </p>
-              <div className="flex items-center gap-2 text-sm text-gray-500 mb-6">
+              <div className="flex items-center gap-2 text-sm text-white/55 mb-6">
                 <Calendar className="w-4 h-4" />
                 <span>4 heures</span>
               </div>
@@ -112,17 +114,17 @@ const Home = () => {
 
             {/* Formation IA & Python */}
             <div className="card-formation">
-              <div className="w-14 h-14 rounded-xl bg-[#2EC4B6]/10 flex items-center justify-center mb-4">
-                <Cpu className="w-7 h-7 text-[#2EC4B6]" />
+              <div className="w-14 h-14 rounded-xl bg-violet-400/15 flex items-center justify-center mb-4">
+                <Cpu className="w-7 h-7 text-violet-400" />
               </div>
-              <h3 className="text-xl font-semibold text-[#0B3D5C] mb-2">
+              <h3 className="text-xl font-semibold text-white mb-2">
                 Programmer et automatiser des tâches avec Python
               </h3>
               <span className="badge-certification mb-4 inline-block">Évaluation Tosa</span>
-              <p className="text-gray-600 mb-4 text-sm">
+              <p className="text-white/70 mb-4 text-sm">
                 Créez vos premiers scripts Python et automatisez des tâches simples. Évaluation Tosa Python Niveau 1.
               </p>
-              <div className="flex items-center gap-2 text-sm text-gray-500 mb-6">
+              <div className="flex items-center gap-2 text-sm text-white/55 mb-6">
                 <Calendar className="w-4 h-4" />
                 <span>4 heures</span>
               </div>
@@ -137,40 +139,40 @@ const Home = () => {
       </section>
 
       {/* Indicateurs Section */}
-      <section className="py-16 bg-white">
+      <section className="py-16 section-plain">
         <div className="section-container">
           <div className="text-center mb-12">
-            <h2 className="text-2xl lg:text-3xl font-bold text-[#0B3D5C] mb-4">
+            <h2 className="text-2xl lg:text-3xl font-bold text-white mb-4">
               Nos indicateurs de résultats
             </h2>
-            <p className="text-gray-600">
+            <p className="text-white/70">
               Des résultats qui témoignent de la qualité de nos formations
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
-            <div className="bg-gradient-to-br from-[#0B3D5C] to-[#1A5A7A] rounded-2xl p-8 text-white text-center">
+            <div className="bg-gradient-to-br from-violet-600 to-violet-900 rounded-2xl p-8 text-white text-center">
               <div className="w-16 h-16 rounded-full bg-white/20 flex items-center justify-center mx-auto mb-4">
-                <Star className="w-8 h-8 text-[#F5A623]" />
+                <Star className="w-8 h-8 text-orange-400" />
               </div>
-              <div className="text-4xl font-bold mb-2">{indicateurs.satisfaction} / 10</div>
-              <p className="text-blue-100">Taux de satisfaction</p>
+              <div className="text-4xl font-bold mb-2"><CountUp value={indicateurs.satisfaction} /> / 10</div>
+              <p className="text-violet-100">Taux de satisfaction</p>
             </div>
 
-            <div className="bg-gradient-to-br from-[#F5A623] to-[#D68910] rounded-2xl p-8 text-white text-center">
+            <div className="bg-gradient-to-br from-orange-500 to-rose-700 rounded-2xl p-8 text-white text-center">
               <div className="w-16 h-16 rounded-full bg-white/20 flex items-center justify-center mx-auto mb-4">
                 <Shield className="w-8 h-8 text-white" />
               </div>
-              <div className="text-4xl font-bold mb-2">{indicateurs.niveau1Garanti}%</div>
+              <div className="text-4xl font-bold mb-2"><CountUp value={indicateurs.niveau1Garanti} />%</div>
               <p className="text-amber-100">Niveau 1 Tosa garanti</p>
             </div>
 
-            <div className="bg-gradient-to-br from-[#2EC4B6] to-[#1A9A8E] rounded-2xl p-8 text-white text-center">
+            <div className="bg-gradient-to-br from-fuchsia-600 to-purple-900 rounded-2xl p-8 text-white text-center">
               <div className="w-16 h-16 rounded-full bg-white/20 flex items-center justify-center mx-auto mb-4">
                 <TrendingUp className="w-8 h-8 text-white" />
               </div>
-              <div className="text-4xl font-bold mb-2">{indicateurs.depassementNiveau1}%</div>
-              <p className="text-teal-100">Taux de dépassement du Niveau 1</p>
+              <div className="text-4xl font-bold mb-2"><CountUp value={indicateurs.depassementNiveau1} />%</div>
+              <p className="text-fuchsia-100">Taux de dépassement du Niveau 1</p>
             </div>
           </div>
 
@@ -183,7 +185,7 @@ const Home = () => {
           </div>
 
           <div className="text-center mt-8">
-            <Link to="/indicateurs" onClick={scrollToTop} className="text-[#0B3D5C] hover:text-[#F5A623] transition-colors font-medium inline-flex items-center gap-2">
+            <Link to="/indicateurs" onClick={scrollToTop} className="text-white hover:text-orange-400 transition-colors font-medium inline-flex items-center gap-2">
               Voir le détail des indicateurs
               <ArrowRight className="w-4 h-4" />
             </Link>
@@ -192,22 +194,22 @@ const Home = () => {
       </section>
 
       {/* Accessibilité Section */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 section-alt">
         <div className="section-container">
           <div className="max-w-4xl mx-auto">
-            <div className="bg-white rounded-2xl p-8 lg:p-12 shadow-lg">
+            <div className="card-cdb rounded-2xl p-8 lg:p-12 shadow-lg">
               <div className="flex flex-col lg:flex-row items-center gap-8">
                 <div className="lg:w-1/3 text-center">
-                  <div className="w-20 h-20 rounded-full bg-[#6B5B95]/10 flex items-center justify-center mx-auto mb-4">
-                    <Accessibility className="w-10 h-10 text-[#6B5B95]" />
+                  <div className="w-20 h-20 rounded-full bg-fuchsia-500/15 flex items-center justify-center mx-auto mb-4">
+                    <Accessibility className="w-10 h-10 text-fuchsia-400" />
                   </div>
-                  <h2 className="text-xl font-bold text-[#0B3D5C]">Accessibilité</h2>
+                  <h2 className="text-xl font-bold text-white">Accessibilité</h2>
                 </div>
                 <div className="lg:w-2/3">
-                  <p className="text-gray-600 mb-4">
+                  <p className="text-white/70 mb-4">
                     Nos formations sont accessibles aux personnes en situation de handicap.
                   </p>
-                  <p className="text-gray-600 mb-6">
+                  <p className="text-white/70 mb-6">
                     Un référent dédié est disponible pour étudier les besoins et proposer des adaptations personnalisées.
                   </p>
                   <Link to="/accessibilite" onClick={scrollToTop} className="btn-secondary text-sm inline-block">
@@ -221,45 +223,45 @@ const Home = () => {
       </section>
 
       {/* Financement Section */}
-      <section className="py-16 bg-white">
+      <section className="py-16 section-plain">
         <div className="section-container">
           <div className="text-center mb-12">
-            <h2 className="text-2xl lg:text-3xl font-bold text-[#0B3D5C] mb-4">
+            <h2 className="text-2xl lg:text-3xl font-bold text-white mb-4">
               Financement
             </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
+            <p className="text-white/70 max-w-2xl mx-auto">
               Nos formations sont accessibles via différents modes de financement
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
-            <div className="text-center p-6 rounded-xl bg-blue-50">
-              <div className="w-14 h-14 rounded-full bg-[#0B3D5C]/10 flex items-center justify-center mx-auto mb-4">
-                <Wallet className="w-7 h-7 text-[#0B3D5C]" />
+            <div className="text-center p-6 rounded-xl bg-violet-500/10">
+              <div className="w-14 h-14 rounded-full bg-violet-500/15 flex items-center justify-center mx-auto mb-4">
+                <Wallet className="w-7 h-7 text-white" />
               </div>
-              <h3 className="font-semibold text-[#0B3D5C] mb-2">CPF</h3>
-              <p className="text-sm text-gray-600">Compte Personnel de Formation</p>
+              <h3 className="font-semibold text-white mb-2">CPF</h3>
+              <p className="text-sm text-white/70">Compte Personnel de Formation</p>
             </div>
 
-            <div className="text-center p-6 rounded-xl bg-teal-50">
-              <div className="w-14 h-14 rounded-full bg-[#2EC4B6]/10 flex items-center justify-center mx-auto mb-4">
-                <CheckCircle className="w-7 h-7 text-[#2EC4B6]" />
+            <div className="text-center p-6 rounded-xl bg-fuchsia-500/10">
+              <div className="w-14 h-14 rounded-full bg-violet-400/15 flex items-center justify-center mx-auto mb-4">
+                <CheckCircle className="w-7 h-7 text-violet-400" />
               </div>
-              <h3 className="font-semibold text-[#0B3D5C] mb-2">Personnel</h3>
-              <p className="text-sm text-gray-600">Financement individuel</p>
+              <h3 className="font-semibold text-white mb-2">Personnel</h3>
+              <p className="text-sm text-white/70">Financement individuel</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* Prochaines sessions Section */}
-      <section className="py-16 bg-[#0B3D5C]">
+      <section className="py-16 section-glow">
         <div className="section-container">
           <div className="text-center mb-12">
             <h2 className="text-2xl lg:text-3xl font-bold text-white mb-4">
               Prochaines sessions
             </h2>
-            <p className="text-blue-100">
+            <p className="text-violet-100">
               Inscrivez-vous à l'une de nos prochaines sessions de formation
             </p>
           </div>
@@ -280,13 +282,13 @@ const Home = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 section-alt">
         <div className="section-container">
           <div className="max-w-3xl mx-auto text-center">
-            <h2 className="text-2xl lg:text-3xl font-bold text-[#0B3D5C] mb-4">
+            <h2 className="text-2xl lg:text-3xl font-bold text-white mb-4">
               Prêt à développer vos compétences ?
             </h2>
-            <p className="text-gray-600 mb-8">
+            <p className="text-white/70 mb-8">
               Contactez-nous pour obtenir plus d'informations ou prendre rendez-vous
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

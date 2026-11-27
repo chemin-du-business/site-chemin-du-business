@@ -23,7 +23,7 @@ const SessionCard = ({ session }: SessionCardProps) => {
         );
       case 'demande':
         return (
-          <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-amber-100 text-amber-700">
+          <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-orange-500/15 text-orange-300">
             <Clock className="w-3 h-3 mr-1" />
             Sur demande
           </span>
@@ -47,17 +47,17 @@ const SessionCard = ({ session }: SessionCardProps) => {
   };
 
   return (
-    <div className="bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+    <div className="card-cdb rounded-xl p-5 border border-white/10 shadow-sm hover:shadow-md transition-shadow">
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <div className="flex items-start gap-4">
-          <div className="w-12 h-12 rounded-xl bg-[#0B3D5C]/10 flex items-center justify-center flex-shrink-0">
-            <Calendar className="w-6 h-6 text-[#0B3D5C]" />
+          <div className="w-12 h-12 rounded-xl bg-violet-500/15 flex items-center justify-center flex-shrink-0">
+            <Calendar className="w-6 h-6 text-white" />
           </div>
           <div>
-            <h4 className="font-semibold text-gray-900 text-lg">{session.formation}</h4>
-            <div className="flex flex-wrap items-center gap-4 mt-2 text-sm text-gray-600">
+            <h4 className="font-semibold text-white text-lg">{session.formation}</h4>
+            <div className="flex flex-wrap items-center gap-4 mt-2 text-sm text-white/70">
               <span className="flex items-center gap-1.5">
-                <Calendar className="w-4 h-4 text-[#F5A623]" />
+                <Calendar className="w-4 h-4 text-orange-400" />
                 {session.date}
               </span>
               <span className="flex items-center gap-1.5">

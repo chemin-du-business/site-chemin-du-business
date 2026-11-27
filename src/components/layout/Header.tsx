@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, Phone, Mail } from 'lucide-react';
 import { calendlyLink } from '@/data/config';
+import Brand from '@/components/Brand';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -50,16 +51,17 @@ const Header = () => {
   };
 
   return (
-    <header className="sticky top-0 z-50 bg-white shadow-sm">
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-[#06060a]/80 backdrop-blur-xl">
+      <div className="scroll-progress" aria-hidden="true" />
       {/* Top bar */}
-      <div className="bg-[#0B3D5C] text-white py-2">
+      <div className="border-b border-white/5 bg-gradient-to-r from-violet-600/25 via-fuchsia-600/15 to-orange-500/25 text-white py-2">
         <div className="section-container flex justify-between items-center text-sm">
           <div className="flex items-center gap-4">
-            <a href="tel:0184801909" className="flex items-center gap-1 hover:text-[#F5A623] transition-colors">
+            <a href="tel:0184801909" className="flex items-center gap-1 hover:text-orange-400 transition-colors">
               <Phone className="w-4 h-4" />
               <span className="hidden sm:inline">01 84 80 19 09</span>
             </a>
-            <a href="mailto:contact@chemindubusiness.fr" className="flex items-center gap-1 hover:text-[#F5A623] transition-colors">
+            <a href="mailto:contact@chemindubusiness.fr" className="flex items-center gap-1 hover:text-orange-400 transition-colors">
               <Mail className="w-4 h-4" />
               <span className="hidden sm:inline">contact@chemindubusiness.fr</span>
             </a>
@@ -68,28 +70,24 @@ const Header = () => {
       </div>
 
       {/* Main navigation */}
-      <div className="section-container">
-        <div className="flex items-center justify-between h-16">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-6">
+        <div className="flex items-center justify-between gap-3 h-[72px]">
           {/* Logo */}
           <Link to="/" onClick={scrollToTop} className="flex items-center gap-3">
-            <img 
-              src="/logo.png" 
-              alt="CHEMIN DU BUSINESS" 
-              className="h-12 w-auto"
-            />
+            <Brand />
           </Link>
 
           {/* Desktop navigation */}
-          <nav className="hidden lg:flex items-center gap-1">
+          <nav className="hidden xl:flex items-center gap-1">
             {navItems.map((item) => (
               <Link
                 key={item.path}
                 to={item.path}
                 onClick={scrollToTop}
-                className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
+                className={`whitespace-nowrap px-2.5 2xl:px-4 py-2 rounded-full text-sm font-medium transition-all ${
                   isActive(item.path)
-                    ? 'text-[#0B3D5C] bg-[#0B3D5C]/10'
-                    : 'text-gray-700 hover:text-[#0B3D5C] hover:bg-gray-50'
+                    ? 'text-white bg-violet-500/15'
+                    : 'text-white/80 hover:text-white hover:bg-white/[0.04]'
                 }`}
               >
                 {item.label}
@@ -98,18 +96,18 @@ const Header = () => {
           </nav>
 
           {/* CTA Buttons */}
-          <div className="hidden lg:flex items-center gap-3">
+          <div className="hidden xl:flex items-center gap-2">
             <Link
               to="/contact"
               onClick={scrollToTop}
-              className="btn-secondary text-sm py-2 px-4"
+              className="btn-secondary !text-[13px] py-2 !px-3.5 whitespace-nowrap"
             >
               Demander des informations
             </Link>
             <button
               type="button"
               onClick={openCalendly}
-              className="btn-primary text-sm py-2 px-4"
+              className="btn-primary !text-[13px] py-2 !px-3.5 whitespace-nowrap"
             >
               Prendre rendez-vous
             </button>
@@ -118,7 +116,7 @@ const Header = () => {
           {/* Mobile menu button */}
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="lg:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors"
+            className="xl:hidden p-2 rounded-lg hover:bg-white/10 transition-colors"
           >
             {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -127,7 +125,7 @@ const Header = () => {
 
       {/* Mobile menu */}
       {isMenuOpen && (
-        <div className="lg:hidden bg-white border-t">
+        <div className="xl:hidden border-t border-white/10 bg-[#0b0b12]">
           <nav className="section-container py-4 flex flex-col gap-2">
             {navItems.map((item) => (
               <Link
@@ -139,8 +137,8 @@ const Header = () => {
                 }}
                 className={`px-4 py-3 rounded-lg text-sm font-medium transition-all ${
                   isActive(item.path)
-                    ? 'text-[#0B3D5C] bg-[#0B3D5C]/10'
-                    : 'text-gray-700 hover:text-[#0B3D5C] hover:bg-gray-50'
+                    ? 'text-white bg-violet-500/15'
+                    : 'text-white/80 hover:text-white hover:bg-white/[0.04]'
                 }`}
               >
                 {item.label}

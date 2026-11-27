@@ -10,14 +10,16 @@ import APropos from '@/pages/APropos';
 import Indicateurs from '@/pages/Indicateurs';
 import Contact from '@/pages/Contact';
 import MentionsLegales from '@/pages/MentionsLegales';
+import MotionEffects from '@/components/MotionEffects';
 import './App.css';
 
 function App() {
   return (
     <Router>
-      <div className="min-h-screen flex flex-col">
+      <div className="relative min-h-screen flex flex-col">
+        <MotionEffects />
         <Header />
-        <main className="flex-grow">
+        <main className="relative z-10 flex-grow">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/formations" element={<Formations />} />

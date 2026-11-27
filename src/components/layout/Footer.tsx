@@ -2,23 +2,21 @@ import { Phone, Mail } from 'lucide-react';
 import { contactInfo } from '@/data/sessions';
 import { horairesSupport } from '@/data/config';
 import ScrollToTopLink from '@/components/ScrollToTopLink';
+import Brand from '@/components/Brand';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#082B42] text-white">
+    <footer className="relative z-10 border-t border-white/10 bg-black/50 text-white">
+      <div className="h-px bg-gradient-to-r from-transparent via-fuchsia-500 to-transparent" aria-hidden="true" />
       {/* Main footer */}
       <div className="section-container py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Company info */}
           <div className="lg:col-span-1">
             <ScrollToTopLink to="/">
-              <img 
-                src="/logo.png" 
-                alt="CHEMIN DU BUSINESS" 
-                className="h-16 w-auto mb-4 brightness-0 invert"
-              />
+              <Brand className="mb-4" />
             </ScrollToTopLink>
             <p className="text-gray-300 text-sm mb-4">
               Organisme de formation spécialisé dans les compétences digitales.
@@ -28,7 +26,7 @@ const Footer = () => {
 
           {/* Navigation */}
           <div>
-            <h3 className="text-lg font-semibold mb-4 text-[#F5A623]">Navigation</h3>
+            <h3 className="text-lg font-semibold mb-4 text-orange-400">Navigation</h3>
             <ul className="space-y-2">
               <li>
                 <ScrollToTopLink to="/" className="text-gray-300 hover:text-white transition-colors text-sm">
@@ -65,7 +63,7 @@ const Footer = () => {
 
           {/* Formations */}
           <div>
-            <h3 className="text-lg font-semibold mb-4 text-[#F5A623]">Nos formations</h3>
+            <h3 className="text-lg font-semibold mb-4 text-orange-400">Nos formations</h3>
             <ul className="space-y-2">
               <li>
                 <ScrollToTopLink to="/formation-wordpress" className="text-gray-300 hover:text-white transition-colors text-sm">
@@ -82,28 +80,28 @@ const Footer = () => {
 
           {/* Contact */}
           <div>
-            <h3 className="text-lg font-semibold mb-4 text-[#F5A623]">Contact</h3>
+            <h3 className="text-lg font-semibold mb-4 text-orange-400">Contact</h3>
             <ul className="space-y-3">
               <li className="flex items-center gap-3">
-                <Phone className="w-5 h-5 text-[#F5A623] flex-shrink-0" />
+                <Phone className="w-5 h-5 text-orange-400 flex-shrink-0" />
                 <div>
                   <a href={`tel:${contactInfo.telephone.replace(/\s/g, '')}`} className="text-gray-300 hover:text-white transition-colors text-sm block">
                     {contactInfo.telephone}
                   </a>
                   {horairesSupport.afficher && (
-                    <span className="text-xs text-gray-400">{horairesSupport.texte}</span>
+                    <span className="text-xs text-white/50">{horairesSupport.texte}</span>
                   )}
                 </div>
               </li>
               <li className="flex items-center gap-3">
-                <Mail className="w-5 h-5 text-[#F5A623] flex-shrink-0" />
+                <Mail className="w-5 h-5 text-orange-400 flex-shrink-0" />
                 <a href={`mailto:${contactInfo.email}`} className="text-gray-300 hover:text-white transition-colors text-sm">
                   {contactInfo.email}
                 </a>
               </li>
             </ul>
-            <div className="mt-4 pt-4 border-t border-gray-700">
-              <p className="text-xs text-gray-400">
+            <div className="mt-4 pt-4 border-t border-white/10">
+              <p className="text-xs text-white/50">
                 Référent handicap :<br />
                 <a href={`mailto:${contactInfo.emailHandicap}`} className="hover:text-white transition-colors">
                   {contactInfo.emailHandicap}
@@ -115,14 +113,14 @@ const Footer = () => {
       </div>
 
       {/* Bottom bar */}
-      <div className="border-t border-gray-700">
+      <div className="border-t border-white/10">
         <div className="section-container py-4">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-gray-400 text-xs text-center md:text-left">
+            <p className="text-white/50 text-xs text-center md:text-left">
               {currentYear} LE CONSULTANT IT (CHEMIN DU BUSINESS) - SIREN : 932 365 083 - NDA : 11770926377
             </p>
             <div className="flex items-center gap-4">
-              <ScrollToTopLink to="/mentions-legales" className="text-gray-400 hover:text-white transition-colors text-xs">
+              <ScrollToTopLink to="/mentions-legales" className="text-white/50 hover:text-white transition-colors text-xs">
                 Mentions légales
               </ScrollToTopLink>
             </div>
