@@ -12,48 +12,8 @@ export interface Session {
 
 export const prochainesSessions: Session[] = [
   {
-    id: 'wp-004',
-    formation: 'WordPress (Tosa)',
-    date: '19/09/2026',
-    modalite: 'Distanciel',
-    statut: 'disponible',
-    places: 15
-  },
-  {
-    id: 'ia-004',
-    formation: 'Python (Tosa)',
-    date: '19/09/2026',
-    modalite: 'Distanciel',
-    statut: 'disponible',
-    places: 15
-  },
-  {
-    id: 'wp-005',
-    formation: 'WordPress (Tosa)',
-    date: '24/10/2026',
-    modalite: 'Distanciel',
-    statut: 'disponible',
-    places: 15
-  },
-  {
-    id: 'ia-005',
-    formation: 'Python (Tosa)',
-    date: '24/10/2026',
-    modalite: 'Distanciel',
-    statut: 'disponible',
-    places: 15
-  },
-  {
     id: 'wp-006',
     formation: 'WordPress (Tosa)',
-    date: '28/11/2026',
-    modalite: 'Distanciel',
-    statut: 'disponible',
-    places: 15
-  },
-  {
-    id: 'ia-006',
-    formation: 'Python (Tosa)',
     date: '28/11/2026',
     modalite: 'Distanciel',
     statut: 'disponible',
