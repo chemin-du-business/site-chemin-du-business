@@ -153,20 +153,6 @@
       radial-gradient(26% 30% at 55% 25%, rgba(192, 38, 211, 0.34), transparent 70%);
     animation: cdb-aurora 14s ease-in-out infinite alternate;
   }
-  .hero-cdb::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background-image:
-      linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
-    background-size: 54px 54px;
-    -webkit-mask-image: radial-gradient(75% 75% at 50% 40%, #000, transparent);
-    mask-image: radial-gradient(75% 75% at 50% 40%, #000, transparent);
-    animation: cdb-grid 18s linear infinite;
-  }
-
   .badge-certification {
     @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-400/25;
   }
@@ -265,7 +251,6 @@
   from { transform: translate3d(-4%, -3%, 0) rotate(0deg) scale(1); }
   to { transform: translate3d(5%, 4%, 0) rotate(8deg) scale(1.12); }
 }
-@keyframes cdb-grid { to { background-position: 54px 54px; } }
 @keyframes cdb-drift { to { transform: translate3d(8vw, -10vh, 0) scale(1.25); } }
 @keyframes cdb-float { 50% { transform: translateY(-14px); } }
 @keyframes cdb-spin { to { transform: rotate(360deg); } }
